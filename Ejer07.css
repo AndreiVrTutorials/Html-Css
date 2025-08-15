@@ -1,0 +1,30 @@
+body{
+    font-family:sans-serif;
+    background-color: #FAFAFA;
+}
+h1{
+    text-align: center;
+    text-transform: capitalize;
+    background-color: #aeaeae;
+    font-weight: 125%;
+}
+#rojo{
+    color: #f10606;
+    text-decoration: underline;
+}
+fieldset{
+    background-color: #EEEEEE;
+    margin-top: 20px;
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-bottom: 20px;
+}
+legend{
+    margin: 0px, 5px;
+    background-color: white;
+    border:3px ;
+    border-color: #EEEEEE;
+}
+div{
+    text-align: right;
+}

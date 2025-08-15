@@ -1,0 +1,12 @@
+#imagen1{
+    float: right;
+}
+
+#p3{
+    clear: both; /*both no flota nada alrededor de este parrafo*/
+}
+#imagen2{
+    position: relative;
+    top: 0px;
+    left: calc(50% - 50px);
+}

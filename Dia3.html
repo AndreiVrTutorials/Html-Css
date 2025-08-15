@@ -1,0 +1,80 @@
+<!DOCTYPE html> <!--con emets poner !-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border ="2">
+        <tr> <!--fila-->
+            <td>Nombre</td>
+            <td>Apellido</td>
+            <td>Edad</td>
+        </tr>
+        <tr> 
+            <td>Nombre1</td>
+            <td>Apellido1</td>
+            <td>Edad1</td>
+        </tr>
+        <tr> 
+            <td>Nombre2</td>
+            <td>Apellido2</td>
+            <td>Edad2</td>
+        </tr>
+        <tr> 
+            <td>Nombre3</td> <!--columna-->
+            <td>Apellido3</td>
+            <td>Edad3</td>
+        </tr>
+    </table>
+
+
+    <!--Ejercicio con emets:-->
+    <table border="2"> <!-- con emets  table[border="2"]>tr*4>td*3>lorem1-->
+        <tr>
+            <td>Lorem.</td>
+            <td>Explicabo?</td>
+            <td>Animi?</td>
+        </tr>
+        <tr>
+            <td>Lorem.</td>
+            <td>Illo.</td>
+            <td>Quaerat.</td>
+        </tr>
+        <tr>
+            <td>Lorem.</td>
+            <td>Tempora!</td>
+            <td>Animi!</td>
+        </tr>
+        <tr>
+            <td>Lorem.</td>
+            <td>Laudantium!</td>
+            <td>Dolorem.</td>
+        </tr>
+    </table>
+<p>
+ <!-- unir celdas, filas y columnas-->
+ <table border="2">
+    <tr>
+        <td rowspan="2">Lorem.</td>
+        <td colspan="2"> A.</td>
+        <!--<td>Autem.</td>--> <!--ahora esta celda no va porque se expande la anterior-->
+    </tr>
+    <tr>
+        <!--<td>Lorem.</td>--> <!--ahora esta celda no va porque se expande la de arriba-->
+        <td>Cumque.</td>
+        <td>Explicabo.</td>
+    </tr>
+    <tr>
+        <td>Lorem.</td>
+        <td colspan="2" rowspan ="2" >Doloribus!</td>
+        
+    </tr>
+    <tr>
+        <td>Lorem.</td>
+    </tr>
+ </table>
+</p>
+</body>
+</html>

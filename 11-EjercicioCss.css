@@ -1,0 +1,29 @@
+body {
+    height: 100%;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    background: url('valladolid.jpg') no-repeat center center/cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.sobrepuesto {
+    text-align: center;
+    color: white;
+}
+
+.escudo {
+    width: 100px; 
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 48px;
+    font-weight: bold;
+    
+}

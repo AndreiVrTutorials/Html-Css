@@ -1,0 +1,24 @@
+table {
+    background-image: url("https://picsum.photos/id/1/200/300");
+    background-repeat: no-repeat;
+    background-position: center; 
+    background-size: 100px 100px;
+}
+#ultimoParrafo{
+    background-color: blanchedalmond;
+    height: 100px;
+    line-height: 100px;
+    vertical-align: middle;
+    /*border-width: 3px;
+    border-color: black;
+    border-style: double;
+    */
+    border: 3px black double;/*todo en uno*/
+}
+#ultimisimo{
+    background-color: coral;
+    clip-path: polygon(10% 25%, 35% 25%, 35% 0%, 65% 0%, 65% 25%, 90% 25%, 90% 50%, 65% 50%, 65% 100%, 35% 100%, 35% 50%, 10% 50%);
+}
+/*div p { /*espacio descendiente de;   >hijos de*/
+ /*   background-color: red;*/
+/*}*/

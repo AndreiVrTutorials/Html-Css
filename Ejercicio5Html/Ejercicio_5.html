@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Información sobre el producto</title>
+</head>
+<body>
+    <h2>Información sobre el producto</h2>
+    <form>
+        <fieldset> <legend>Datos básicos</legend>
+            <br>Nombre
+            <p><input type="text" name="nombre" c></p>
+            <br>Descripción 
+            <p><textarea cols="70" rows="8"></textarea></p>
+            <p>Foto <input type="file" name="foto"></p>
+            <p><input type="checkbox" name="contador" value="visitas">Añadir contador de visitas</p>
+        </fieldset>
+        <p>
+            <fieldset><legend>Datos económicos</legend>
+                <p>Precio <input type="number"name="precio" value="precio"> €   Impuestos 
+                     <select name="impuestos">
+                        <option value ="4%">4%</option>
+                        <option value ="10%">10%</option>
+                        <option value ="21%">21%</option>
+                    </select>
+                </p>
+                Pomoción
+                <p><input type="radio" name="Promocion" value="0"> Ninguno
+                    <p><input type="radio" name="Promocion" value="1"> Transporte gratuito </p>
+                    <p><input type="radio" name="Promocion" value="2"> Descuento 5% </p>
+                </p>
+            </fieldset>
+            <br><input type="submit" value="Enviar">
+        </p>
+    </form>
+</body>
+</html>

@@ -1,0 +1,23 @@
+p {
+    background-color: antiquewhite;
+    color: brown;
+  }
+body{
+     background-color: lightgoldenrodyellow;
+    }
+#resaltar1{
+  /* colores, selecciona por identificador '#'*/
+  background-color: yellow;
+  /*color: blueviolet;*/
+}
+.tipo1 {
+  /*selecciona por clase el '.'*/
+  font-size: 20px;
+  font-weight: bold;
+  color:darkolivegreen;/*prevalece el color del identificador*/
+}
+.tipo2{
+  font-size: 70px;
+  font-weight: bold;
+  color:blue;
+}

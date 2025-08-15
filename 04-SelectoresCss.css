@@ -1,0 +1,47 @@
+td[width]{
+    background-color: chocolate;
+}
+
+td[width="50%"]{
+    font-size: 50px;
+    background-color:darkseagreen
+}
+
+
+td:not([width="50%"]){
+    font-style: italic;
+}
+
+/*Selectores pseudoclase*/
+a:visited{
+    color: chocolate;
+}
+
+a:hover{
+    color: darkorchid;
+}
+
+a:active{
+    color: aquamarine;
+}
+
+input:focus{
+    background-color: cyan;
+    color: coral;
+}
+
+p:first-of-type{
+    background-color: darkkhaki;
+}
+
+p:last-of-type{
+    background-color: rgb(152, 162, 250)
+}
+
+p:nth-child(2n+1){
+    background-color: gold;
+}
+
+span:last-child{
+    font-size: 40px;
+}

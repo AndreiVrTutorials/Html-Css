@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form method="get" ><!-- <form method="get"> viene por defecto, no hace falta ponerlo ,  action="https://gregorio.com/recibe_datos"-->
+        <fieldset>
+            <p>Nombre:<input type="text" name="nombre" placeholder="Inserte su nombre" title="Nombre"></p> <!--control mayus p menu de funcionalidades ,  placeholder="Inserte su nombre" sale en gris clarito enseñando una especie de ayuda al igual que  title="Nombre"-->
+            <p>Edad:<input type="number" name="edad" required></p> <!-- con required sale que ese campo es obligatorio-->
+            <p>Contrasena:<input type="password" name="contrasena"></p> <!-- con datos delicados como este, mejor no através de una url-->
+            <p>Color favorito:<input type="color" name="color"></p>
+            <p>Fecha:<input type="date" name="fecha"></p>
+            <p>Fecha2:<input type="datetime-local" name="fecha2"></p>
+            <p>Fichero:<input type="file" name="fichero"></p>
+            <p>Oculto:<input type="hidden" name="oculto" value="45"></p> <!--permite ocultar información del usuario, perecido a las cookies, por ejemplo puedes usarlo para ver la hora a la que entra por primera vez, tras dar al enviar se envia-->
+        </fieldset>
+
+        <p><textarea name="sugerencias" id="Inserte información..." cols="100" rows="10" maxlength="4" minlength="2" ></textarea></p> <!-- maxlength="4" máximos caracteres / minlength="2" minimo de caracteres-->
+        <p>Deporte favorito: 
+            <input type="checkbox" name="deporte" value="Baloncesto">Baloncesto
+            <input type="checkbox"  name="deporte" value="Futbol">Futbol
+            <input type="checkbox"  name="deporte" value="Tenis">Tenis
+            <input type="checkbox"  name="deporte" value="Natacion">Natacion
+        </p>
+        <p>Sexo: 
+            <input type="radio" name="sexo" value="Hombre">Hombre
+            <input type="radio" name="sexo" value="Mujer">Mujer
+        </p>
+        <p>Ciudad<select name="ciudad" multiple> <!--si pones multiple puedes seleccionar varios, ya no sale como desplegable-->
+            <option value="Madrid">Madrid</option>
+            <option value="Barcelona">Barcelona</option><!-- si en vez de poner en value el nombre, ponemos un numero, envias el valor del seleccionado-->
+            <option value="Valencia">Valencia</option> <!-- con control pulsado puedes elegir varios-->
+            <option value="Sevilla">Sevilla</option>
+            </select>
+        </p>
+
+
+        <a href="https://gregoiofer.com">Enlace</a>
+        <input type="submit" value="Enviar">
+        <input type="reset" value="Borrar">
+    </form>
+</body>
+</html>

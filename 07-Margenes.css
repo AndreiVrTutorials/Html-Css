@@ -1,0 +1,49 @@
+#parrafo1{
+    border: dotted 3px red;
+    background-color: aqua;
+    padding: 20px; /*Espacio que separa la linea de puntos del texto*/
+    padding-right: 100px;
+    text-align: justify;
+    margin: 15px;
+    margin-bottom: 100px;
+}
+p:last-of-type{
+    border: solid 3px rgb(166, 255, 0);
+}
+#nombre{
+    border: 3px solid purple;
+    width: 50%;
+    margin: auto; /*Centra el componente*/
+    text-align: center;
+}
+#Imagen1{ /*Como centrar una imagen */
+    width: 50%;
+    margin-left: 25%;
+    border: solid 5px orange;
+    
+}
+#Imagen2{
+ display: block;
+ margin:auto;
+}
+#Imagen3{
+    display: block;
+    margin-left:calc(50% - 100px);
+}
+li:hover{
+    list-style-type: none;
+    background-color: rgb(44, 195, 201);
+    color: yellow;
+    
+}
+li{
+    width: 100px;
+    display: inline-block;
+    text-align: center;
+    margin: 2px;
+    padding: 2px;
+  
+}
+ul{
+   margin: auto;
+}

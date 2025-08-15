@@ -1,0 +1,64 @@
+
+*{/*con este podemos poner cualquier elemento*/
+    margin: 0%;
+    padding: 10px;/*margen interno*/
+}
+
+body {
+    background-color: #00a2ff;
+}
+p{
+    background-color: #00a2ff;
+}
+
+h1 {
+    text-align: center;
+    background-color:white;
+    text-align: 20px;
+   
+}
+h2{
+    color: white;
+    text-align: 20px;
+    background-color:rgb(0, 102, 255)
+}
+
+#datos_personales{
+    background-color: #00a2ff;
+}
+.datos1 {
+    color: red;
+    text-decoration: underline;
+}
+
+
+
+/* Sección de Experiencia Laboral */
+#experiencia_laboral {
+    background-color: #00a2ff;
+    padding: 10px;
+}
+
+.datos2 {
+    color:yellow;
+}
+
+/* Sección de Educación y Formación */
+#educacion {
+    background-color: #00a2ff;
+    padding: 10px;
+}
+.datos3{
+    color: white;
+}
+h3{
+    background-color: #00a2ff;
+    padding: 10px;
+    color: white;
+}
+h5{
+    background-color: #00ccff;
+   text-align:  10px;
+   color: white;
+    
+}

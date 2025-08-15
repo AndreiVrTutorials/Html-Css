@@ -1,0 +1,6 @@
+p:first-of-type{/*con first of type para el primero de los parrafos*/
+    column-count: 2;
+}
+p{
+    text-align: justify;
+}

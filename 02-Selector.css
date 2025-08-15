@@ -1,0 +1,8 @@
+p>span{
+    /*los span descendientes de p, si envez de un esoacio > significa "hijo" directo, si pones + seleccionas los adyacentes*/
+    color:fuchsia ;
+}
+p+p{
+    font-size: large;
+    background-color: darkorange;
+}

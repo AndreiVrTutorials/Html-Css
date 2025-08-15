@@ -1,0 +1,44 @@
+span{
+    color: rgb(0, 119, 255);
+}
+
+p{
+    background-color: #00800050;/*si añadimos dos digitos más, es la transparencia*/
+}
+
+body{
+    background-color: blueviolet;
+}
+
+p:first-of-type{
+
+    letter-spacing: 5px;
+    
+}
+
+p:hover{
+    word-spacing: 20px;
+    
+}
+
+#parrafo2{
+    text-align: justify;
+}
+
+.miclase{
+    text-decoration: line-through underline;
+    text-transform: uppercase; /*capitalize primera letra siempre mayuscula*/
+    
+}
+p{
+    text-indent: calc(10%+10px); /*separacion de sangria*/
+    text-shadow:2px 2px 4px brown; /*1, separacion en x; 2, separacion en y; 3,fondo*/
+}
+p:last-of-type{
+    line-height: 30px; /*altura de la linea*/
+    font-size: 30px;
+    font-weight: bold; /*nergrita*/
+    font-style: italic; /*cursiva*/
+    font-family: "Rubik Wet Paint", system-ui; /*para más tipografia en google fonts, hay que poner enlace en head*/
+    font-variant: small-caps;/*todo mayusculas, la primera de cada palabra es más grande*/
+}

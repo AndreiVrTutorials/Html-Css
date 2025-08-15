@@ -1,0 +1,35 @@
+body {
+    margin: 0px;
+}
+
+.propiedades1 {
+    margin: 50px;
+    border: solid blue thin;
+}
+
+.propiedades2{
+    margin: 10px;
+    border: dotted red thin;
+}
+
+img {
+    float: left;
+}
+
+.parrafo3 {
+    height: 200px;
+    background-color: #ededed;
+    width: 200px;
+    margin-top: 0px;
+    float: right;
+}
+/* esto resetea las caracteristicas por defecto
+*{
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	text-decoration: none;
+	border: none;
+	outline: none;
+}
+*/

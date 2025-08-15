@@ -1,0 +1,38 @@
+.zonasColor{
+    width: 100px;
+    height: 100px;
+    position:absolute;
+    
+}
+#div1{
+    left: 10px;
+    top: 10px;
+    z-index: 3; /*cambiamos el 1 por el 3*/
+    background-color: pink;
+}
+#div2{
+    left: 20px;
+    top:20px;
+    z-index: 2;
+    background-color: red;
+}
+#div3{
+    left:30px;
+    top: 30px;
+    z-index: 1;
+    background-color: lightblue;
+}
+#principal{
+    float: left;
+
+}
+#panelesColor{
+    width: 150px;
+    height: 150px;
+
+}
+/*
+p{
+    margin-left: 150px; ////el texto se pone al lado, no se superpone
+*/
+
