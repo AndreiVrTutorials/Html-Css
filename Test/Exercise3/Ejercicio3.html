@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+</head>
+<body>
+    <form>
+        <fieldset>
+            <legend>Datos</legend>
+            <p><select name="Juego" required>
+                    <option value="" disabled selected>-Seleccione una opción-</option>
+                    <option value="1">Opcion 1</option>
+                    <option value="2">Opcion 2</option>
+                    <option value="3">Opcion 3</option>
+                    <option value="4">Opcion 4</option>
+            </p></select>
+            <p><textarea name="comentarios" cols="50" rows="20"></textarea></p>
+            <p>Elija una opción:
+                <input type="radio" name="opcion" value="00"> Opción A
+                <input type="radio" name="opcion" value="01"> Opción B
+                <input type="radio" name="opcion" value="02" checked> Opción C
+            </p>
+            <p></p>
+
+            <input type="submit" value="Enviar">
+            <input type="submit" value="Borrar">
+        </fieldset>
+    </form>
+</body>
+</html>
